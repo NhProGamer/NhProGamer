@@ -1,189 +1,58 @@
-<!-- Bannière animée -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:94e2d5,100:cba6f7&height=200&section=header&text=Néo%20Huyghe&fontSize=50&fontColor=1e1e2e&fontAlignY=35"/>
-</p>
+<!-- Pictures are built by assets/build.py in the nhsoul.fr theme (uv run assets/build.py). -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Bonjour, je suis Néo Huyghe. Développeur backend en alternance chez Elosi, je fais tourner des logiciels en prod’ depuis 2024.">
+</picture>
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=94E2D5&center=true&vCenter=true&width=600&lines=Développeur+Backend+Passionné;Étudiant+BUT2+Informatique;À+la+recherche+d'une+alternance" alt="Typing SVG" />
-</h1>
+Je conçois, je mets en ligne et je fais tourner seul des logiciels en production pour de vrais clients. Portfolio complet sur **[nhsoul.fr](https://nhsoul.fr)**.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Backend-Developer-94e2d5?style=for-the-badge&logo=go&logoColor=1e1e2e"/>
-  <img src="https://img.shields.io/badge/Open%20To-Alternance-cba6f7?style=for-the-badge&logo=handshake&logoColor=1e1e2e"/>
-  <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20Gaming-89dceb?style=for-the-badge&logo=googlecloud&logoColor=1e1e2e"/>
-</p>
+## Des logiciels qui tournent pour de vrai
 
----
+- **[Clown School](https://nhsoul.fr/projects/clown-school/)** : La plateforme de formations vidéo de Clown Art, que je fais tourner seul. En production depuis 2024.
+- **[Comptoir](https://nhsoul.fr/projects/comptoir/)** : Le système de vente que j’ai conçu pour la marque de vêtements Bleitsan. En production depuis 2025.
+- **[baggydessine.fr](https://nhsoul.fr/projects/baggydessine/)** : Le site d’une artiste, avec ses expositions à visiter en 360°. En ligne depuis décembre 2026.
+- **[OrionAuth](https://nhsoul.fr/projects/orionauth/)** : Mon serveur OAuth 2.0 / OpenID Connect en Go : MFA, passkeys, RBAC, journal d’audit.
+- **[OrionDrive](https://nhsoul.fr/projects/oriondrive/)** : Mon Drive auto-hébergé : un binaire Go et son application Vue, partage, WebDAV et SFTP.
+- **[Shamus](https://git.nhsoul.fr/nhpro/shamus)** : Un Loup-Garou en temps réel : backend Go avec WebSockets et PostgreSQL. En cours.
 
-## 🚀 À propos de moi
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
+  <img src="assets/rule-light.svg" width="100%" alt="">
+</picture>
 
-```go
-type Developer struct {
-    Name        string
-    Role        string
-    Location    string
-    Education   string
-    Interests   []string
-    CurrentGoal string
-}
+<img src="assets/band.svg" width="100%" alt="Le code peut venir d’une IA. La responsabilité, non. Co-authored-by : Claude, GPT, Gemini, Mistral. Reviewed-by, Tested-by, Deployed-by, Maintained-by : Néo Huyghe.">
 
-neo := Developer{
-    Name:        "Néo Huyghe",
-    Role:        "Backend Developer",
-    Location:    "France 🇫🇷",
-    Education:   "BUT2 Informatique",
-    Interests:   []string{"Backend", "Cloud", "Gaming", "DevOps", "Architecture distribuée"},
-    CurrentGoal: "Trouver une alternance pour développer mes compétences",
-}
+## 9 ans de pratique
+
+```text
+*     2026  OrionAuth, OrionDrive, et Comptoir pour Bleitsan
+*     2025  dynamo et NatsBridge publiés en open source
+*     2024  Je passe au Go, et je livre Clown School à Baggydessine, mon premier client
+|\
+| *   2023  NhDynamo, mon premier outil Java pour piloter mes serveurs
+| *   2020  NhSoul, mon serveur Minecraft, son launcher et ses bots Discord
+|/
+*     2017  Premiers montages Arduino, fin du CM2
 ```
 
-### 💡 Ce qui me passionne
+## Ce que j’utilise
 
-🔧 **Architecture & Performance** — Concevoir des systèmes backend robustes, scalables et optimisés  
-☁️ **Cloud Native** — Conteneurisation, orchestration et déploiement distribué  
-🎮 **Gaming Tech** — Développement de serveurs de jeux et systèmes multijoueurs  
-⚡ **Systems Programming** — Go, concurrence, message brokers et microservices
+- **Langages** : Go, TypeScript, Python, Java, Rust, C#
+- **Backend** : API REST, Protobuf, microservices, NATS, OAuth2 / OIDC, JWT
+- **Bases de données** : PostgreSQL, MySQL, Redis, MongoDB
+- **Frameworks** : Gin, Vue.js, Express.js, FastAPI, Wails
+- **Outils** : Docker, Docker Compose, Git, Linux
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
+  <img src="assets/rule-light.svg" width="100%" alt="">
+</picture>
 
-## 🔥 Projets en cours
+<a href="mailto:contact@nhsoul.fr">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dialog-dark.svg">
+    <img src="assets/dialog-light.svg" width="100%" alt="Un logiciel à faire tourner ? Écrivez-moi : contact@nhsoul.fr">
+  </picture>
+</a>
 
-<table>
-<tr>
-<td width="50%">
-
-### 🐺 Shamus
-**Backend de jeu Loup-Garou en ligne**
-- 🛠️ Stack: Go, WebSocket
-- ⚡ Gestion temps réel des parties
-- 🔐 Authentification & sécurité
-
-</td>
-<td width="50%">
-
-### 🎮 Ecosystem Minecraft
-**Suite d'outils serveurs gaming**
-- 📦 Plugins PaperMC/Spigot
-- 🌐 Proxies Velocity/BungeeCord
-- 🔌 APIs & outils d'administration
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Stack Technique
-
-<details open>
-<summary><b>💻 Langages & Frameworks</b></summary>
-<br>
-
-**Backend**  
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Frameworks**  
-![Gin](https://img.shields.io/badge/Gin-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Wails](https://img.shields.io/badge/Wails-FF4D00?style=for-the-badge&logo=go&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🗄️ Databases & Messaging</b></summary>
-<br>
-
-**Bases de données**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**Message Brokers**  
-![NATS](https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🔧 DevOps & Tools</b></summary>
-<br>
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</details>
-
----
-
-## 📊 Statistiques GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=NhProGamer&show_icons=true&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5&border_color=313244&hide_border=false&include_all_commits=true&count_private=true" height="150"/>
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=NhProGamer&layout=compact&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5&border_color=313244&hide_border=false&langs_count=8" height="150"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=NhProGamer&theme=catppuccin-mocha&hide_border=false&border=313244&ring=94e2d5&fire=cba6f7&currStreakLabel=94e2d5" height="150"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NhProGamer&bg_color=1e1e2e&color=cdd6f4&line=94e2d5&point=cba6f7&area=true&hide_border=false&border_color=313244" width="95%"/>
-</p>
-
----
-
-## 🎯 Objectifs 2025
-
-```yaml
-learning:
-  - "Approfondir Go (concurrence avancée, performance)"
-  - "Maîtriser Kubernetes & orchestration"
-  - "Explorer Rust pour la performance système"
-  
-building:
-  - "Finaliser Shamus et lancer la beta"
-  - "Contribuer à des projets open-source"
-  - "Créer du contenu technique (blog/articles)"
-  
-career:
-  - "Décrocher une alternance backend/DevOps"
-  - "Participer à des hackathons"
-  - "Développer mon réseau professionnel"
-```
-
----
-
-## 📫 Restons en contact
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/neo-huyghe">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:contact@nhsoul.fr">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/NhProGamer">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NhProGamer&color=94e2d5&style=for-the-badge&label=Visiteurs" alt="Profile views"/>
-</p>
-
----
-
-<p align="center">
-  <i>💼 Actuellement à la recherche d'une alternance — N'hésite pas à me contacter !</i>
-</p>
-
-<!-- Footer animé -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:cba6f7,100:94e2d5&height=120&section=footer"/>
-</p>
+Ailleurs : [nhsoul.fr](https://nhsoul.fr), [LinkedIn](https://www.linkedin.com/in/neo-huyghe), [Forgejo](https://git.nhsoul.fr/nhpro) et mon [CV](https://nhsoul.fr/cv/).
